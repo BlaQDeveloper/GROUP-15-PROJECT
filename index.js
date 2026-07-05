@@ -11,7 +11,7 @@ if (menuToggle && mobileNav) {
 }
 
 //The anime API url
-const url = 'https://graphql.anilist.co';
+const url = 'https://graphql.anilist.co/';
 
 // Current focus: handle anime search requests and render the results UI in the page.
 const searchInput = document.getElementById('search-input');
@@ -223,7 +223,7 @@ fetch(url, popularOptions)
             }
 
             return `
-                <div class=" rounded-md bg-zinc-900 shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:shadow-indigo-500/25">
+                <div class="rounded-md bg-zinc-900 shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:shadow-indigo-500/25">
                     <img  class="rounded-t-md w-full" src="${anime.coverImage.large}" alt="${title}">
                     <h2 class="text-center uppercase">${title}</h2>
                     ${airingHtml}
@@ -288,7 +288,7 @@ fetch(url, trendingOptions)
                     <img class="rounded-t-md w-full" src="${anime.coverImage.large}" alt="${title}">
                     <h2 class="text-center uppercase">${title}</h2>
                     ${airingHtml}
-                  </div>
+                </div>
             `;
         }).join('');
     })
@@ -296,4 +296,3 @@ fetch(url, trendingOptions)
         console.error('Error:', error);
         document.getElementById('trending-container').innerText = 'Failed to load trending anime data.';
     });
-
