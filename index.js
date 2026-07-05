@@ -11,7 +11,7 @@ if (menuToggle && mobileNav) {
 }
 
 //The anime API url
-const url = 'https://graphql.anilist.co/';
+const url = 'https://graphql.anilist.co';
 
 // Current focus: handle anime search requests and render the results UI in the page.
 const searchInput = document.getElementById('search-input');
